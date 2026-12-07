@@ -1,0 +1,7 @@
+{
+  "name": "godot-games",
+  "version": "1.0.0",
+  "description": "Arbeitsweise für 3D-Spiele mit Godot 4 (GDScript): Projektaufbau, automatisierte Screenshot-Tests, Low-Poly-Modelle aus Blender-Python-Generatoren, Shader- und Kamera-Fallen, Windows-Export.",
+  "keywords": ["godot", "gamedev", "gdscript", "blender", "lowpoly", "testing"],
+  "license": "MIT"
+}

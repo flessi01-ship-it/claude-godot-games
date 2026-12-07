@@ -1,0 +1,20 @@
+{
+  "name": "godot-games",
+  "owner": {
+    "name": "godot-games maintainers"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for building 3D games with Godot 4",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "godot-games",
+      "source": "./plugins/godot-games",
+      "description": "Arbeitsweise für 3D-Spiele mit Godot 4: automatisierte Screenshot-Tests, Low-Poly-Modelle aus Blender-Python, Shader-/Kamera-Fallen, Windows-Export.",
+      "version": "1.0.0",
+      "category": "development",
+      "keywords": ["godot", "gamedev", "gdscript", "blender", "lowpoly", "testing"]
+    }
+  ]
+}
