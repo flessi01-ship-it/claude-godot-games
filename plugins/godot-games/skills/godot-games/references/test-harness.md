@@ -75,6 +75,10 @@ Regeln, die sich bewährt haben:
 - Zustände, die ein Bild braucht (Nebel aufgedeckt, Tageszeit, Wetter), im Test erzwingen – sonst testet man Zufall.
 - Reviews einzelner Objekte: einen Schalter wie `--prop-review=a+b` bauen, der je Art eine platzierte Instanz sucht (Kindknoten `<art>_<n>` oder Gruppe), Nebel aufdeckt, die Figur daneben stellt, Kamera fest einstellt und `prop_<art>.png` speichert.
 - Ein Not-Aus über Engine-`--quit-after <Frames>` gehört in jeden automatisierten Aufruf.
+- Erkundungsnebel vor Nahaufnahmen aufdecken (`fog.reveal(pos, r)`) und die Figur kurz hinstellen – sonst zeigt das Bild nur grauen Nebel.
+- Flackern lässt sich zählen statt nur fotografieren: die Figur in kleinen Schritten über einen Pfad bewegen (Position setzen, 2 Frames warten), dabei den Zustand (z. B. Menge ausgeblendeter Wände) vergleichen und Wechsel zählen; das für mehrere Kamerawinkel wiederholen. Wenige Wechsel = an echten Grenzen, Dutzende = Flackern.
+- Prüfungen relativ formulieren (`vorher - 6`), nicht mit absoluten Zahlen: Ein wiederverwendetes Szenario bringt eigene Gegenstände mit (Truhe war schon voll).
+- Für Wiederauftauchen/Nachwachsen nicht echt warten: `skip_time(sekunden)` des Systems aufrufen und danach Anzahl und Abstand zum alten Platz loggen.
 
 ## Typische Befehle
 

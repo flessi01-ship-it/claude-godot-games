@@ -5,16 +5,16 @@
   },
   "metadata": {
     "description": "Claude Code plugins for building 3D games with Godot 4",
-    "version": "1.0.0"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "godot-games",
       "source": "./plugins/godot-games",
-      "description": "Arbeitsweise für 3D-Spiele mit Godot 4: automatisierte Screenshot-Tests, Low-Poly-Modelle aus Blender-Python, Shader-/Kamera-Fallen, Windows-Export.",
-      "version": "1.0.0",
+      "description": "Arbeitsweise für 3D-Spiele und begehbare Welten mit Godot 4 (GDScript, C#): automatisierte Screenshot-Tests, Low-Poly-Modelle aus Blender-Python, Shader-/Kamera-Fallen, Windows-Export.",
+      "version": "1.1.0",
       "category": "development",
-      "keywords": ["godot", "gamedev", "gdscript", "blender", "lowpoly", "testing"]
+      "keywords": ["godot", "gamedev", "gdscript", "csharp", "geodata", "blender", "lowpoly", "testing"]
     }
   ]
 }
